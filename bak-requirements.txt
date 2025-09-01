@@ -1,0 +1,10 @@
+requests
+openai
+dashscope
+dotenv
+daytona
+langchain-openai
+langchain
+mcp-use
+asyncio
+transformers
